@@ -1,0 +1,19 @@
+# Backend
+expense-tracker/backend/target/
+expense-tracker/backend/*.jar
+
+# Frontend
+expense-tracker/frontend/node_modules/
+expense-tracker/frontend/build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+nohup.out
